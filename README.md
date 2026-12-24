@@ -111,6 +111,10 @@ Mi objetivo es desarrollarme profesionalmente en el área de ingeniería de soft
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
+<a href="mailto:fernando.s.castillo@outlook.com">
+  <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Outlook"/>
+</a>
+
 </div>
 
 ---
