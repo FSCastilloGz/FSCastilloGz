@@ -71,7 +71,7 @@ de software, donde aplico y mejoro mis conocimientos.
 Sistema web orientado a la gestión de ventas e inventario.
 
 **🛠️ Tecnologías:**
-`PHP` `Laravel` `Blade` `JavaScript` `Docker`
+`PHP` `Laravel` `Blade` `JavaScript` `Docker` `MySQL`
 
 **🔗 Enlaces:**
 
