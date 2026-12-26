@@ -61,20 +61,38 @@ Me apasiona el desarrollo de software, la programación y la creación de soluci
 
 ## 🚀 Mis proyectos
 
-<div align="center">
-
-| Proyecto | Descripción | Tecnologías |
-|----------|-------------|-------------|
-| 🌐 Portafolio Web | Mi página web profesional | HTML, CSS, JavaScript |
-| ☕ Aplicación Java | Proyecto de desarrollo de software | Java |
-| 🗄️ Base de Datos | Proyecto de gestión de información | SQL |
-| 🤖 Proyecto de IA | Aplicación de inteligencia artificial | Python |
-
-</div>
-
-> 📌 Próximamente compartiré mis proyectos y sus respectivos repositorios.
+Aquí encontrarás algunos de mis proyectos de desarrollo
+de software, donde aplico y mejoro mis conocimientos.
 
 ---
+
+### 🛒 1. VentaPro | Sistema de Ventas e Inventario
+
+Sistema web orientado a la gestión de ventas e inventario.
+
+**🛠️ Tecnologías:**
+`PHP` `Laravel` `Blade` `JavaScript` `Docker`
+
+**🔗 Enlaces:**
+
+[![Ver Demo](https://img.shields.io/badge/🌐_Ver_Demo-0078D4?style=for-the-badge)](https://fscastillogz.github.io/ventapro-portafolio/)
+
+[![GitHub](https://img.shields.io/badge/Repositorio-181717?style=for-the-badge&logo=github)](https://github.com/FSCastilloGz/ventapro-portafolio)
+
+> 🔒 El código fuente original se mantiene privado.
+
+---
+
+<!-- ### 📦 2. Sistema de Inventario Full Stack
+
+Aplicación web para la gestión de productos e inventario.
+
+**🛠️ Tecnologías:**
+`React` `JavaScript` `CoreUI` `Bootstrap` `Docker`
+
+**🚧 Estado:** En desarrollo.
+
+--- -->
 
 ## 🎓 Formación académica
 
