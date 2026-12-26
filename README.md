@@ -4,7 +4,7 @@
 
 ### 💻 Desarrollador de Software | 🚀 Full Stack en formación
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Bienvenido+a+mi+perfil+de+GitHub;Estudiante+de+Ingenieria+de+Software;Apasionado+por+la+tecnologia;Futuro+Desarrollador+Full+Stack" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Bienvenido+a+mi+perfil+de+GitHub;Apasionado+por+la+tecnologia;Futuro+Desarrollador+Full+Stack" />
 
 </div>
 
