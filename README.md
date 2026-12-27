@@ -66,7 +66,7 @@ de software, donde aplico y mejoro mis conocimientos.
 
 ---
 
-### 🛒 1. VentaPro | Sistema de Ventas e Inventario
+### 🛒 1. VentaPro | Sistema de Gestion de Ventas e Inventario
 
 Sistema web orientado a la gestión de ventas e inventario.
 
@@ -74,10 +74,7 @@ Sistema web orientado a la gestión de ventas e inventario.
 `PHP` `Laravel` `Blade` `JavaScript` `Docker` `MySQL`
 
 **🔗 Enlaces:**
-
-[![Ver Demo](https://img.shields.io/badge/🌐_Ver_Demo-0078D4?style=for-the-badge)](https://fscastillogz.github.io/ventapro-portafolio/)
-
-[![GitHub](https://img.shields.io/badge/Repositorio-181717?style=for-the-badge&logo=github)](https://github.com/FSCastilloGz/ventapro-portafolio)
+[![GitHub](https://img.shields.io/badge/Repositorio-181717?style=for-the-badge&logo=github)](https://github.com/FSCastilloGz/repo-ventapro)
 
 > 🔒 El código fuente original se mantiene privado.
 
