@@ -74,6 +74,7 @@ Sistema web orientado a la gestión de ventas e inventario.
 `PHP` `Laravel` `Blade` `JavaScript` `Docker` `MySQL`
 
 **🔗 Enlaces:**
+
 [![GitHub](https://img.shields.io/badge/Repositorio-181717?style=for-the-badge&logo=github)](https://github.com/FSCastilloGz/repo-ventapro)
 
 > 🔒 El código fuente original se mantiene privado.
